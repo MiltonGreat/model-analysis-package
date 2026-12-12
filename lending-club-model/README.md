@@ -12,6 +12,21 @@ found a model that passes its fairness screen but fails its performance floor.
 ![Status](https://img.shields.io/badge/Status-Portfolio%20Artifact-lightgrey)
 
 ---
+> **Transparency.** This repository's specifications, notebooks, and validation
+> opinion were produced with AI assistance and then reviewed against the
+> specification suite (LC-A01–LC-A07). The review is the verdict chain: Notebook
+> 03 authors the verdict against the pre-registered criteria in LC-A01-PDR §6,
+> using the point mapping in LC-A07-DCR (`outputs/reports/performance_summary_v2.json`,
+> `authored_by: "NB03"`); Notebook 04 inherits the verdict without re-deriving it
+> (`outputs/reports/compliance_scorecard_v2.json`, `verdict_inherited_from: "NB03"`);
+> the analyst-authored `validation opinion/opinion.md` states the verdict in
+> prose. The chain found five validation findings (four HIGH, one MEDIUM) and
+> produced an APPROVE WITH CONDITIONS verdict at risk score 4/10 (MODERATE). **The
+> verdict chain is the project's primary claim, not the code.** The code in
+> `notebooks/` is the state NB03 validated; the remediated state is the successor
+> the remediation plan (`governance/MAP-RP-LC-001.md`) describes. Read the
+> validation opinion and the machine-authored `performance_summary_v2.json`
+> before the notebooks. Full disclosure in [`TRANSPARENCY.md`](TRANSPARENCY.md).
 
 ## The business problem
 
