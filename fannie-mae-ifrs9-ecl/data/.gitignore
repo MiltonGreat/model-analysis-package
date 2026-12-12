@@ -1,0 +1,14 @@
+# Data — not committed (see data/README.md)
+Fannie Mae.zip
+data/fannie_mae_final_clean.csv
+data/fannie_mae_raw_sample.csv
+
+# Generated outputs — not committed except the reports
+logs/
+outputs/reports/*.json.bak
+outputs/figures/
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
