@@ -9,6 +9,14 @@
 ![Status](https://img.shields.io/badge/Status-Portfolio%20Artifact-lightgrey)
 
 ---
+> **Transparency.** This repository's specifications and reconciliation record were
+> produced with AI assistance and then reviewed against the code. The review is the
+> reconciliation record (`governance/reconciliation-record.md`, A09): it compares what the
+> code does against what it was specified to do, records sixteen divergences, and states a
+> resolution for each — eleven closed, five open or partially compliant. **A09 is the
+> project's primary claim, not the code.** The code in `notebooks/` is the pre-reconciliation
+> state; the reconciled successors are described in A09. Read the record before the
+> notebooks. Full disclosure in [`TRANSPARENCY.md`](TRANSPARENCY.md).
 
 ## The business problem
 
