@@ -14,8 +14,8 @@
 
 A bank's credit risk model has two questions to answer before it can be deployed:
 
-1. **Is the model fit for purpose?** (validation → [Go to Lending Club repo](https://github.com/MiltonGreat/credit-risk-model-validation.git))
-2. **What does it mean for capital and provisioning under stress?** (framework → [Go to Fannie Mae project](https://github.com/MiltonGreat/fannie-mae-ifrs9-portfolio/tree/main))
+1. **Is the model fit for purpose?** (validation → [[Go to Lending Club repo](https://github.com/MiltonGreat/model-analysis-package/tree/main/lending-club-model)])
+2. **What does it mean for capital and provisioning under stress?** (framework → [Go to Fannie Mae project](https://github.com/MiltonGreat/model-analysis-package/tree/main/fannie-mae-ifrs9-ecl))
 
 These are different questions, answered by different teams, under different regulatory frameworks. Most portfolio projects answer one or the other. This package answers both — and, critically, shows how the two answers connect through a shared governance layer.
 
@@ -31,7 +31,7 @@ Separately, a mortgage ECL pipeline was built on Fannie Mae data to demonstrate 
 
 The package contains **three layers of artifacts** — the project deliverables, the governance framework, and the project governance artifacts — organized around **two projects**, each following the **twelve-deliverable MAP structure**.
 
-**The three layers are the package-level view.** They describe how the artifacts are organized across the package. **The twelve-deliverable MAP structure is the per-project view** — it describes the structure within each project. A reader who wants the package's organization reads the three layers; a reader who wants the per-project structure reads the twelve-deliverable table in the [`EXECUTIVE_SUMMARY.md`](deliverables/EXECUTIVE_SUMMARY.md).
+**The three layers are the package-level view.** They describe how the artifacts are organized across the package. **The twelve-deliverable MAP structure is the per-project view** — it describes the structure within each project. A reader who wants the package's organization reads the three layers; a reader who wants the per-project structure reads the twelve-deliverable table in the [`EXECUTIVE_SUMMARY.md`](https://github.com/MiltonGreat/model-analysis-package/blob/main/EXECUTIVE%20SUMMARY.md).
 
 ### Layer 1 — Project deliverables (7 files in `deliverables/`)
 
@@ -114,9 +114,9 @@ Both projects use the same twelve-deliverable structure. **This is the per-proje
 
 **If you want the synthesis:** read this README from start to finish. The "What this package demonstrates" section is the synthesis; the two layers of artifacts above are the parts.
 
-**On the two executive summaries.** This README has its own "Executive summary" section below, and there is also an [`EXECUTIVE_SUMMARY.md`](deliverables/EXECUTIVE_SUMMARY.md) deliverable. **They are different documents with different jobs:**
+**On the two executive summaries.** This README has its own "Executive summary" section below, and there is also an [`EXECUTIVE_SUMMARY.md`](https://github.com/MiltonGreat/model-analysis-package/blob/main/EXECUTIVE%20SUMMARY.md) deliverable. **They are different documents with different jobs:**
 - **This README's executive summary** is the **package-level summary** — it summarizes the two projects for a reader who wants a two-paragraph version of each.
-- **The `EXECUTIVE_SUMMARY.md` deliverable** is the **navigational document** — it presents the twelve MAP deliverables per project, the two-paradigm narrative, and the side-by-side verdicts.
+- **The `EXECUTIVE_SUMMARY.md`** is the **navigational document** — it presents the twelve MAP deliverables per project, the two-paradigm narrative, and the side-by-side verdicts.
 
 A reader who reads only one gets a coherent picture. A reader who reads both gets the picture at two registers.
 
@@ -226,8 +226,8 @@ The distinction between "the Lending Club project is validated" and "the Fannie 
 
 ## Related repositories
 
-- [lending-club-model-validation](https://github.com/MiltonGreat/credit-risk-model-validation/blob/main/README.md) — the independent validation artifact
-- [fannie-mae-ifrs9-framework](https://github.com/MiltonGreat/fannie-mae-ifrs9-portfolio/tree/main) — the stress-testing framework artifact
+- [lending-club-model-validation](https://github.com/MiltonGreat/model-analysis-package/tree/main/lending-club-model)— the independent validation artifact
+- [fannie-mae-ifrs9-framework](https://github.com/MiltonGreat/model-analysis-package/tree/main/fannie-mae-ifrs9-ecl) — the stress-testing framework artifact
 
 ## License
 
